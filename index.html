@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h1 class="logo">✨ Sheila's Portfolio ✨</h1>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeBtn">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h2 class="fade-in"> 💕</h2>
+        <p class="fade-in delay">Welcome to my web portfolio!</p>
+        <button class="cta fade-in delay2" onclick="scrollToAbout()">Learn More</button>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="card slide-up">
+        <h2>About Me</h2>
+        <p>
+            My name is Sheila. This is my web portfolio for Crea 330 for Fall 2025 semester, this is how I look like and this is my first year coding. I have learned alot of new things in this class. In this class, I learned how to build my own website using HTML, CSS, and JavaScript, I learned how to create a webpage structure, style it with colors and layouts, and make it interactive, I also learned how to debug my code and fix mistakes when things didn’t work the first time, and I learned how HTML controls the content, CSS controls the design, and JavaScript controls the behavior It was very challenging at first but I got the hang of it with lots of practice of course.
+        </p>
+        <img src="profile.jpg" class="profile-img" alt="My photo">
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="card slide-up">
+        <h2>Here are some of my projects 💗</h2>
+        <div class="project-list">
+            <a class="project-card" href="https://zapatasn-commits.github.io/lyric-search-app/" target="_blank">🎵 Lyrics Search App</a>
+            <a class="project-card" href="https://zapatasn-commits.github.io/piano-project/" target="_blank">🎹 Build a Piano</a>
+            <a class="project-card" href="https://zapatasn-commits.github.io/voice-assistant/" target="_blank">💻 Voice Assistant</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card slide-up">
+        <h2>Contact Me 💌</h2>
+        <input type="text" id="nameInput" placeholder="Your name..." />
+        <button id="helloBtn">Say Hello</button>
+        <p id="message"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
